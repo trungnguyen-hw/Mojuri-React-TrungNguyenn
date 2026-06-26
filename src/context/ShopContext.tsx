@@ -30,6 +30,7 @@ export interface CartItem {
 interface ShopContextType {
   products: Product[];
   loadingProducts: boolean;
+  productsError: string;
   cart: CartItem[];
   wishlist: Product[];
   user: { email: string; id: string; role?: string } | null;
@@ -82,9 +83,12 @@ export const ShopProvider: React.FC<{ children: React.ReactNode }> = ({ children
     localStorage.setItem('mojuri_wishlist', JSON.stringify(wishlist));
   }, [wishlist]);
 
+  const [productsError, setProductsError] = useState<string>('');
+
   // Fetch products from backend
   const fetchProducts = async (filters?: { category?: string; search?: string; sort?: string }) => {
     setLoadingProducts(true);
+    setProductsError('');
     try {
       let url = `${API_BASE_URL}/products`;
       const params = new URLSearchParams();
@@ -96,10 +100,27 @@ export const ShopProvider: React.FC<{ children: React.ReactNode }> = ({ children
         url += `?${params.toString()}`;
       }
       const response = await fetch(url);
+      
+      const contentType = response.headers.get("content-type");
+      if (!response.ok || (contentType && contentType.includes("text/html"))) {
+        throw new Error("Không tải được sản phẩm từ backend production.");
+      }
+      
       const data = await response.json();
       
+      let productsList: any[] = [];
+      if (Array.isArray(data)) {
+        productsList = data;
+      } else if (data && Array.isArray(data.products)) {
+        productsList = data.products;
+      } else if (data && Array.isArray(data.data)) {
+        productsList = data.data;
+      } else {
+        throw new Error("Không tải được sản phẩm từ backend production.");
+      }
+      
       // Map MongoDB structure to old Frontend structure to prevent breaks
-      const mapped = data.map((p: any) => ({
+      const mapped = productsList.map((p: any) => ({
         id: p._id || p.id,
         name: p.name,
         price: p.salePrice && p.salePrice > 0 ? p.salePrice : p.price,
@@ -119,8 +140,9 @@ export const ShopProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }));
       
       setProducts(mapped);
-    } catch (error) {
+    } catch (error: any) {
       console.error('Failed to fetch products from backend:', error);
+      setProductsError(error.message || 'Không tải được sản phẩm từ backend production.');
       setProducts([]);
     } finally {
       setLoadingProducts(false);
@@ -199,6 +221,7 @@ export const ShopProvider: React.FC<{ children: React.ReactNode }> = ({ children
       value={{
         products,
         loadingProducts,
+        productsError,
         cart,
         wishlist,
         user,

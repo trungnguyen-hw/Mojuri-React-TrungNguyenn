@@ -4,7 +4,7 @@ import { useShop } from '../context/ShopContext';
 import { ProductCard } from '../components/ProductCard';
 
 export const Shop: React.FC = () => {
-  const { products, loadingProducts, fetchProducts } = useShop();
+  const { products, loadingProducts, productsError, fetchProducts } = useShop();
   const [searchParams, setSearchParams] = useSearchParams();
   
   // Get active filters from URL search params
@@ -194,8 +194,13 @@ export const Shop: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Loading State */}
-                  {loadingProducts ? (
+                  {/* Error/Loading State */}
+                  {productsError ? (
+                    <div className="text-center my-5 p-5" style={{ backgroundColor: '#fff3f3', border: '1px solid #ecc', borderRadius: '4px', color: '#a00' }}>
+                      <h3>Không tải được sản phẩm từ backend production.</h3>
+                      <p>{productsError}</p>
+                    </div>
+                  ) : loadingProducts ? (
                     <div className="text-center my-5 p-5">
                       <div className="spinner-border text-warning" role="status">
                         <span className="visually-hidden">Loading products...</span>
