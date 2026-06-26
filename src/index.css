@@ -1,0 +1,48 @@
+/* Mojuri Admin Button Styling for Header */
+
+.admin-header-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 6px 16px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  text-decoration: none !important;
+  margin-right: 15px;
+}
+
+/* On Homepage with dark banner / white text */
+.site-header.color-white .admin-header-btn {
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.site-header.color-white .admin-header-btn:hover {
+  background-color: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+/* On other pages with light background / dark text */
+.site-header:not(.color-white) .admin-header-btn {
+  color: #000000;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.site-header:not(.color-white) .admin-header-btn:hover {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
+
+/* Ensure mobile header can align admin button neatly */
+.header-mobile-fixed .admin-mobile-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000000;
+}

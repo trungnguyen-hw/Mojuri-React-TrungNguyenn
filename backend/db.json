@@ -1,0 +1,442 @@
+{
+  "User": [
+    {
+      "_id": "usr_admin",
+      "name": "Mojuri Administrator",
+      "email": "admin@mojuri.com",
+      "password": "$2a$10$ycmQ9uzDRLlB3WHdq/pEZe1B7uxG6.y69fDvZIkYLUWkE0xth4B6.",
+      "role": "admin",
+      "status": "Active",
+      "createdAt": "2026-06-25T04:41:28.328Z",
+      "updatedAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "usr_trung",
+      "name": "trungngo1903",
+      "email": "trungngo1903@gmail.com",
+      "password": "$2a$10$9QXJ4.44PjloNu/PBGQ7q.ze3.4eWyef//bcEt9k571aJ/DmMSvyu",
+      "role": "admin",
+      "status": "Active",
+      "createdAt": "2026-06-26T01:50:55.044Z",
+      "updatedAt": "2026-06-26T02:03:44.256Z"
+    },
+    {
+      "_id": "usr_cust_a",
+      "name": "Nguyen Van A",
+      "email": "customerA@gmail.com",
+      "password": "$2a$10$/8z6Iv0bH3eHLGppNmefm.EOVNBAn9Wp8vTYbg7dH2/n3r.F9m59S",
+      "role": "user",
+      "status": "Active",
+      "createdAt": "2026-06-26T02:03:44.316Z",
+      "updatedAt": "2026-06-26T02:03:44.316Z"
+    },
+    {
+      "_id": "usr_cust_b",
+      "name": "Tran Thi B",
+      "email": "customerB@gmail.com",
+      "password": "$2a$10$oFisANzAwuXkX3iWSEKQx.Nkqrvf5MtRkx5jlKpllCTKhAtB9VsdC",
+      "role": "user",
+      "status": "Active",
+      "createdAt": "2026-06-26T02:03:44.375Z",
+      "updatedAt": "2026-06-26T02:03:44.375Z"
+    }
+  ],
+  "Category": [
+    {
+      "_id": "cat_rings",
+      "name": "Rings",
+      "slug": "rings",
+      "description": "Luxury Diamond and Gold Rings",
+      "status": "Active",
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "cat_necklaces",
+      "name": "Necklaces",
+      "slug": "necklaces",
+      "description": "Fine chains and gemstone pendants",
+      "status": "Active",
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "cat_earrings",
+      "name": "Earrings",
+      "slug": "earrings",
+      "description": "Gold hoops and diamond studs",
+      "status": "Active",
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "cat_bracelets",
+      "name": "Bracelets",
+      "slug": "bracelets",
+      "description": "Elegantly stacked tennis bracelets",
+      "status": "Active",
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "cat_charms",
+      "name": "Charms",
+      "slug": "charms",
+      "description": "Exquisite personalized charms",
+      "status": "Active",
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    }
+  ],
+  "Product": [
+    {
+      "_id": "prod_1",
+      "name": "Medium Flat Hoops",
+      "slug": "medium-flat-hoops",
+      "description": "These elegant Medium Flat Hoops are crafted with precision, featuring a sleek and modern flat surface design that catches the light beautifully.",
+      "thumbnail": "/media/product/1.jpg",
+      "gallery": [
+        "/media/product/1.jpg",
+        "/media/product/1-2.jpg"
+      ],
+      "price": 150,
+      "salePrice": 100,
+      "stock": 25,
+      "category": "Earrings",
+      "status": "in_stock",
+      "isTrending": true,
+      "isNew": true,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_2",
+      "name": "Twin Hoops",
+      "slug": "twin-hoops",
+      "description": "Double the style with these gorgeous Twin Hoops. Crafted from high-quality sterling silver with a thick layer of 18k gold plating.",
+      "thumbnail": "/media/product/3.jpg",
+      "gallery": [
+        "/media/product/3.jpg",
+        "/media/product/3-2.jpg"
+      ],
+      "price": 100,
+      "salePrice": 90,
+      "stock": 12,
+      "category": "Earrings",
+      "status": "in_stock",
+      "isTrending": true,
+      "isNew": false,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_3",
+      "name": "Diamond Bracelet",
+      "slug": "diamond-bracelet",
+      "description": "A stunning tennis-style Diamond Bracelet featuring delicate, hand-set crystals that sparkle from every angle. Features a secure clasp.",
+      "thumbnail": "/media/product/7.jpg",
+      "gallery": [
+        "/media/product/7.jpg",
+        "/media/product/7-2.jpg"
+      ],
+      "price": 790,
+      "salePrice": 500,
+      "stock": 5,
+      "category": "Bracelets",
+      "status": "in_stock",
+      "isTrending": true,
+      "isNew": true,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_4",
+      "name": "Silver And Turquoise Earrings",
+      "slug": "silver-and-turquoise-earrings",
+      "description": "Beautiful sterling silver earrings highlighted by vibrant natural turquoise stones.",
+      "thumbnail": "/media/product/5.jpg",
+      "gallery": [
+        "/media/product/5.jpg"
+      ],
+      "price": 120,
+      "salePrice": 120,
+      "stock": 0,
+      "category": "Earrings",
+      "status": "out_of_stock",
+      "isTrending": false,
+      "isNew": false,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_5",
+      "name": "Gold Pendant Necklace",
+      "slug": "gold-pendant-necklace",
+      "description": "18k gold necklace with a minimalistic geometric pendant. Timeless design that complements any neckline.",
+      "thumbnail": "/media/product/9.jpg",
+      "gallery": [
+        "/media/product/9.jpg"
+      ],
+      "price": 350,
+      "salePrice": 320,
+      "stock": 18,
+      "category": "Necklaces",
+      "status": "in_stock",
+      "isTrending": false,
+      "isNew": true,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_6",
+      "name": "Classic Diamond Ring",
+      "slug": "classic-diamond-ring",
+      "description": "Exquisite engagement ring featuring a brilliant-cut center diamond, supported by a polished white gold band.",
+      "thumbnail": "/media/product/11.jpg",
+      "gallery": [
+        "/media/product/11.jpg"
+      ],
+      "price": 1200,
+      "salePrice": 950,
+      "stock": 3,
+      "category": "Rings",
+      "status": "in_stock",
+      "isTrending": true,
+      "isNew": true,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_7",
+      "name": "Gold Chain Anklet",
+      "slug": "gold-chain-anklet",
+      "description": "Delicate gold chain anklet, perfect for subtle summer accessorizing.",
+      "thumbnail": "/media/product/2.jpg",
+      "gallery": [
+        "/media/product/2.jpg"
+      ],
+      "price": 95,
+      "salePrice": 75,
+      "stock": 8,
+      "category": "Bracelets",
+      "status": "in_stock",
+      "isTrending": false,
+      "isNew": true,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_8",
+      "name": "Ruby Pendant Necklace",
+      "slug": "ruby-pendant-necklace",
+      "description": "Stunning 18k yellow gold necklace with a vibrant red ruby heart-shaped pendant.",
+      "thumbnail": "/media/product/4.jpg",
+      "gallery": [
+        "/media/product/4.jpg"
+      ],
+      "price": 480,
+      "salePrice": 480,
+      "stock": 4,
+      "category": "Necklaces",
+      "status": "in_stock",
+      "isTrending": true,
+      "isNew": true,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_9",
+      "name": "Sapphire Stud Earrings",
+      "slug": "sapphire-stud-earrings",
+      "description": "Deep blue sapphire studs surrounded by a halo of tiny pavé diamonds, set in 14k white gold.",
+      "thumbnail": "/media/product/6.jpg",
+      "gallery": [
+        "/media/product/6.jpg"
+      ],
+      "price": 600,
+      "salePrice": 520,
+      "stock": 2,
+      "category": "Earrings",
+      "status": "in_stock",
+      "isTrending": false,
+      "isNew": false,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_10",
+      "name": "Silver Rope Bracelet",
+      "slug": "silver-rope-bracelet",
+      "description": "Classic sterling silver rope-weave bracelet with a sturdy lobster clasp.",
+      "thumbnail": "/media/product/8.jpg",
+      "gallery": [
+        "/media/product/8.jpg"
+      ],
+      "price": 85,
+      "salePrice": 85,
+      "stock": 30,
+      "category": "Bracelets",
+      "status": "in_stock",
+      "isTrending": false,
+      "isNew": false,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_11",
+      "name": "Emerald Cut Ring",
+      "slug": "emerald-cut-ring",
+      "description": "Vintage-inspired ring featuring a large emerald cut green stone on a textured gold band.",
+      "thumbnail": "/media/product/10.jpg",
+      "gallery": [
+        "/media/product/10.jpg"
+      ],
+      "price": 750,
+      "salePrice": 650,
+      "stock": 6,
+      "category": "Rings",
+      "status": "in_stock",
+      "isTrending": true,
+      "isNew": false,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "prod_12",
+      "name": "Pearl Drop Earrings",
+      "slug": "pearl-drop-earrings",
+      "description": "Timeless freshwater cultured pearls dangling gracefully from 18k yellow gold hooks.",
+      "thumbnail": "/media/product/12.jpg",
+      "gallery": [
+        "/media/product/12.jpg"
+      ],
+      "price": 180,
+      "salePrice": 150,
+      "stock": 15,
+      "category": "Earrings",
+      "status": "in_stock",
+      "isTrending": false,
+      "isNew": true,
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "bm3rjut58v56snny9alh0p",
+      "createdAt": "2026-06-26T02:06:25.552Z",
+      "updatedAt": "2026-06-26T02:06:25.552Z",
+      "name": "NguyenPhuTrung",
+      "slug": "nguyenphutrung",
+      "description": "hihihaha",
+      "thumbnail": "/media/product/1.jpg",
+      "gallery": [
+        "/media/product/1.jpg"
+      ],
+      "price": 8888,
+      "salePrice": 8888,
+      "stock": 1,
+      "category": "Earrings",
+      "status": "in_stock",
+      "isTrending": false,
+      "isNew": true
+    },
+    {
+      "_id": "iiysasf1sfar4ybbvufsug",
+      "createdAt": "2026-06-26T02:06:25.554Z",
+      "updatedAt": "2026-06-26T02:06:25.554Z",
+      "name": "NguyenPhuTrung",
+      "slug": "nguyenphutrung",
+      "description": "hihihaha",
+      "thumbnail": "/media/product/1.jpg",
+      "gallery": [
+        "/media/product/1.jpg"
+      ],
+      "price": 8888,
+      "salePrice": 8888,
+      "stock": 1,
+      "category": "Earrings",
+      "status": "in_stock",
+      "isTrending": false,
+      "isNew": true
+    }
+  ],
+  "Blog": [
+    {
+      "_id": "blog-1",
+      "title": "How to Choose the Perfect Diamond Ring",
+      "slug": "how-to-choose-the-perfect-diamond-ring",
+      "excerpt": "Discover the 4Cs of diamond quality and find a ring that will last a lifetime.",
+      "content": "When shopping for a diamond ring, understanding the 4Cs—Cut, Color, Clarity, and Carat weight—is essential. The cut determines how brilliantly the diamond reflects light. Color grades range from D to Z. Clarity measures flaws, and Carat is the diamond weight.",
+      "coverImage": "/media/blog/1.jpg",
+      "category": "Rings",
+      "status": "Published",
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "blog-2",
+      "title": "Top Jewelry Trends for Summer 2026",
+      "slug": "top-jewelry-trends-for-summer-2026",
+      "excerpt": "From bold hoops to colorful gemstone necklaces, check out the must-have accessories.",
+      "content": "This summer is all about making a statement. Large gold hoop earrings are returning, along with layered pendant necklaces featuring colorful turquoise and emerald stones.",
+      "coverImage": "/media/blog/2.jpg",
+      "category": "Earrings",
+      "status": "Published",
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    }
+  ],
+  "Contact": [
+    {
+      "_id": "contact-1",
+      "name": "Nguyen Van A",
+      "email": "customerA@gmail.com",
+      "subject": "Inquiry on Ring Sizes",
+      "message": "Hello, I want to ask if the Classic Diamond Ring is available in size S? Thank you!",
+      "status": "unread",
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "contact-2",
+      "name": "Tran Thi B",
+      "email": "customerB@gmail.com",
+      "subject": "Delivery Time Query",
+      "message": "Hi Mojuri team, does delivery to HCMC take 2 days? Thanks.",
+      "status": "read",
+      "createdAt": "2026-06-26T02:03:44.375Z"
+    }
+  ],
+  "Order": [
+    {
+      "_id": "order-1",
+      "customerName": "Nguyen Van A",
+      "email": "customerA@gmail.com",
+      "phone": "0912345678",
+      "address": "456 Nguyen Trai Street, Ward 7, District 5, Ho Chi Minh City",
+      "items": [
+        {
+          "productId": "prod_1",
+          "name": "Medium Flat Hoops",
+          "price": 100,
+          "quantity": 2,
+          "thumbnail": "/media/product/1.jpg"
+        },
+        {
+          "productId": "prod_2",
+          "name": "Twin Hoops",
+          "price": 90,
+          "quantity": 1,
+          "thumbnail": "/media/product/3.jpg"
+        }
+      ],
+      "subtotal": 290,
+      "shippingFee": 15,
+      "total": 305,
+      "paymentMethod": "Credit Card",
+      "status": "Pending",
+      "createdAt": "2026-06-25T04:41:28.329Z"
+    },
+    {
+      "_id": "order-2",
+      "customerName": "Tran Thi B",
+      "email": "customerB@gmail.com",
+      "phone": "0987654321",
+      "address": "789 Le Lai Street, District 1, Ho Chi Minh City",
+      "items": [
+        {
+          "productId": "prod_2",
+          "name": "Twin Hoops",
+          "price": 90,
+          "quantity": 1,
+          "thumbnail": "/media/product/3.jpg"
+        }
+      ],
+      "subtotal": 90,
+      "shippingFee": 15,
+      "total": 105,
+      "paymentMethod": "COD",
+      "status": "Completed",
+      "createdAt": "2026-06-26T02:03:44.375Z"
+    }
+  ]
+}
